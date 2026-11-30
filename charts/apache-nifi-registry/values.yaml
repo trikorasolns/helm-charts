@@ -248,3 +248,6 @@ app:
   nifi.registry.db.driver.directory: /opt/nifi-registry/nifi-registry-current/drivers
   # nifi.registry.db.username=nifireg
   # nifi.registry.db.password=changeme
+
+persistence:
+  storageClassName: csi-rbd-sc
