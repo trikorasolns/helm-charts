@@ -8,7 +8,6 @@ metadata:
 data:
   # mysql (default), mssql, oracle, postgres, mariadb
   DB_ENGINE: {{ default "mariadb" .Values.persistence.dbType }}
-
   # LDOC_MEMORY: memory allocated for LogicalDOC expressed in MB (default is 2000)
   DB_HOST: {{ default "mariadb" .Values.persistence.dbHost }}
   DB_PORT: {{ default "3306" .Values.persistence.dbPort | quote }}
@@ -16,5 +15,5 @@ data:
   {{- if .Values.persistence.dbInstance }}
   DB_INSTANCE: {{ .Values.persistence.dbInstance }}
   {{- end }}
-  DB_MANUALURL: false
+  DB_MANUALURL: "false"
   #DB_URL: the jdbc url to connect to the database (remember to set DB_MANUALURL to 'true')
