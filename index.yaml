@@ -187,6 +187,20 @@ entries:
     urls:
     - https://github.com/trikorasolns/helm-charts/releases/download/keycloak-0.1.1/keycloak-0.1.1.tgz
     version: 0.1.1
+  logicaldoc:
+  - apiVersion: v2
+    appVersion: 9.2.0
+    created: "2026-12-03T16:22:00.568302862Z"
+    description: A Helm chart to deploy the Logicaldoc application on Kubernetes.
+    digest: cc43efa75490d2d507639ac3b0aec7adc360d39afd34339ba94c020c1cd6ef82
+    maintainers:
+    - email: ac@trikorasolutions.com
+      name: jacobdotcosta
+    name: logicaldoc
+    type: application
+    urls:
+    - https://github.com/trikorasolns/helm-charts/releases/download/logicaldoc-0.1.0/logicaldoc-0.1.0.tgz
+    version: 0.1.0
   mariadb:
   - apiVersion: v2
     appVersion: "10.6"
@@ -374,4 +388,4 @@ entries:
     urls:
     - https://github.com/trikorasolns/helm-charts/releases/download/sonarqube-0.1.0/sonarqube-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-13T22:13:32.196906694Z"
+generated: "2026-12-03T16:22:00.56832849Z"
