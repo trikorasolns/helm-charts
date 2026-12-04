@@ -136,10 +136,12 @@ volumeMounts:
 #   mountPath: "/etc/foo"
 #   readOnly: true
 - name: logicaldoc-conf
-  mountPath: "/LogicalDOC/conf"
+  mountPath: "/opt/logicaldoc/conf"
+  # mountPath: "/LogicalDOC/conf" # For Enterprise Edition
   readOnly: false
 - name: logicaldoc-repository
-  mountPath: "/LogicalDOC/repository"
+  mountPath: "/opt/logicaldoc/repository"
+  # mountPath: "/LogicalDOC/repository" # For Enterprise Edition
   readOnly: false
 
 nodeSelector: {}
